@@ -4,6 +4,7 @@ author: Eitrlif Lokason
 ---
 
 # Тело как последний аргумент.
+![Тело как последний аргумент](/assets/images/Cialo.webp)
 
 В среду, 25 ноября, двадцатидвухлетний Эдвард, украинец по происхождению, [пришёл к зданию министерства и президентского дворца](https://www.fakt.pl/wydarzenia/polska/warszawa/samopodpalenie-kolo-palacu-prezydenckiego-wiemy-dlaczego-to-zrobil/x9p36vv?fbclid=IwY2xjawV07klleHRuA2FlbQIxMQBwZG9mBHNydGMGYXBwX2lkATAAAR-8GxSF4hbez9fb4Zc017k28w1lCjfqAFqUd-5SF2znoy1276uRpFsr9_zdjw_aem_18fV2l28vGDk9CN_xYL42Q) с плакатом, на котором требовал равного отношения к полякам и украинцам.
 Примерно после 17.00 он достал воспламеняющуюся жидкость, подготовленную заранее, облил ею себя и совершил самоподжог. Прохожие, а также представители служб безопасности успели потушить молодого человека, при этом он всё равно попал в больницу в довольно тяжёлом состоянии.
