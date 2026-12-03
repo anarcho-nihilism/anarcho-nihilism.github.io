@@ -3,6 +3,7 @@ author: Eitrlif Lokason
 ---
 
 # Szukanie komfortu i bezpieczeństwa jako przeszkoda w działaniu
+![Szukanie komfortu i bezpieczeństwa jako przeszkoda w działaniu](/assets/images/malpa.webp)
 
 W dzisiejszych upolitycznionych community bardzo często słyszy się takie hasła jak *„komunikacja bez przemocy”* (NVC), *„safe space”* itd. Podobno umiejętność takiej komunikacji i szukanie tej słynnej bezpiecznej przestrzeni gwarantują lepszą współpracę w grupach i pomagają uniknąć wypalenia. A cały zestaw zasad i reguł, które mają zapewnić wszystkim komfortową atmosferę, jest obowiązkowy przy dyskusji na każdy temat.
 
