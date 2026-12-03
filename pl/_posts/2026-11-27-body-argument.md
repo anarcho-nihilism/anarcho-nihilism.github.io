@@ -4,7 +4,7 @@ author: Eitrlif Lokason
 ---
 
 # Ciało jako ostatni argument.
-![Ciało jako ostatni argument](/assets/images/cialo.webp)
+![Ciało jako ostatni argument](/assets/images/Cialo.webp)
 
 W środę, 25 listopada, dwudziestodwuletni Edward, Ukrainiec z pochodzenia, [przyszedł pod budynek ministerstwa i Pałac Prezydencki](https://www.fakt.pl/wydarzenia/polska/warszawa/samopodpalenie-kolo-palacu-prezydenckiego-wiemy-dlaczego-to-zrobil/x9p36vv?fbclid=IwY2xjawV07klleHRuA2FlbQIxMQBwZG9mBHNydGMGYXBwX2lkATAAAR-8GxSF4hbez9fb4Zc017k28w1lCjfqAFqUd-5SF2znoy1276uRpFsr9_zdjw_aem_18fV2l28vGDk9CN_xYL42Q) z transparentem, na którym domagał się równego traktowania Polaków i Ukraińców.
 Mniej więcej po 17:00 wyjął przygotowany wcześniej łatwopalny płyn, oblał się nim i podpalił. Przechodniom i funkcjonariuszom służb bezpieczeństwa udało się ugasić młodego mężczyznę, mimo to trafił do szpitala w dość ciężkim stanie.
